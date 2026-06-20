@@ -144,8 +144,6 @@ The dataset contains nutritional information for Starbucks beverages including:
 
 Atharva Bagade
 
-Final Year Engineering Student | Data Analytics Enthusiast
-
 ---
 
 ## ⭐ Project Highlights
