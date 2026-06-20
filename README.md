@@ -80,7 +80,7 @@ This project demonstrates data cleaning, transformation, DAX calculations, dashb
 
 ### Main Dashboard
 
-![Dashboard Overview](Images/Dashboard-image.png)
+![Dashboard Overview](Screenshots/Dashboard-image.png)
 
 ---
 
